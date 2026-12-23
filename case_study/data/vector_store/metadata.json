@@ -1,0 +1,66 @@
+[
+    {
+        "chunk_id": 0,
+        "source": "eoffice_sop_manual.txt",
+        "content": "\nNATIONAL INFORMATICS CENTRE (NIC)\nSTANDARD OPERATING PROCEDURE: e-OFFICE\nTRAINING EDITION\n\nSection 1.1: Digital Signature Certificate (DSC)\n\nAll electronic files moved for financial approval\nabove Rs. 25,000 must be digitally signed using\na Class-3 Digital Signature Certificate (DSC)\nor Aadhaar-based eSign.\n\nUnsigned green-sheet notings on financial files\nare treated as draft remarks and are not valid\nfor audit clearance.\n\nSection 2.4: File Movement and Turnaround Time\n\nRoutine administrative e",
+        "references": [
+            "Section 1.1",
+            "Section 2.4"
+        ]
+    },
+    {
+        "chunk_id": 1,
+        "source": "eoffice_sop_manual.txt",
+        "content": "valid\nfor audit clearance.\n\nSection 2.4: File Movement and Turnaround Time\n\nRoutine administrative e-Files must not remain\npending at any single desk for more than\n3 working days.\n\nUrgent e-Files marked with a Red Flag must be\nprocessed within 24 hours.\n\nSection 3.2: VPN and Parichay Authentication\n\nAccess outside NICNET or SWAN is permitted\nonly through the official NIC VPN client combined\nwith Parichay Two-Factor Authentication (2FA).\n\nSharing Parichay credentials or OTPs is prohibited.\n\nSecti",
+        "references": [
+            "Section 2.4",
+            "Section 3.2"
+        ]
+    },
+    {
+        "chunk_id": 2,
+        "source": "eoffice_sop_manual.txt",
+        "content": "arichay Two-Factor Authentication (2FA).\n\nSharing Parichay credentials or OTPs is prohibited.\n\nSection 4.0: Digitization and Weed-Out of Dak\n\nPhysical letters must be scanned at 200 DPI\nin PDF/A format and diarized in the e-Office\nReceipt module.\n\nAfter verification, the physical copy must be\nretained in the Central Registry Unit guard file\nfor 6 months.\n\nAfter 6 months, non-statutory physical\ncorrespondence may be weeded out with\napproval of the Section Officer.\n",
+        "references": [
+            "Section 4.0"
+        ]
+    },
+    {
+        "chunk_id": 3,
+        "source": "eoffice_sop_manual.txt",
+        "content": "respondence may be weeded out with\napproval of the Section Officer.\n",
+        "references": []
+    },
+    {
+        "chunk_id": 4,
+        "source": "gfr_procurement_rules.txt",
+        "content": "\nGOVERNMENT OF INDIA - MINISTRY OF FINANCE\nEXTRACT: GENERAL FINANCIAL RULES (GFR)\nTRAINING EDITION\n\nRule 154: Purchase of Goods without Quotation\n\nPurchase of goods up to the value of Rs. 50,000\non each occasion may be made without inviting\nquotations or bids on the basis of a certificate\nrecorded by the competent authority.\n\nRule 155: Purchase of Goods by Purchase Committee\n\nWhere an item is not available on GeM, purchase\nof goods costing above Rs. 50,000 and up to\nRs. 5,00,000 may be made on t",
+        "references": [
+            "Rule 154",
+            "Rule 155"
+        ]
+    },
+    {
+        "chunk_id": 5,
+        "source": "gfr_procurement_rules.txt",
+        "content": "available on GeM, purchase\nof goods costing above Rs. 50,000 and up to\nRs. 5,00,000 may be made on the recommendation\nof a duly constituted Local Purchase Committee\nconsisting of three members.\n\nRule 149: Government e-Marketplace (GeM)\n\nProcurement of common use goods and services\navailable on GeM is mandatory for Ministries\nand Departments.\n\nRule 196: Disposal of Obsolete IT Hardware\n\nUnserviceable or obsolete IT hardware must be\ncertified by a Technical Condemnation Committee\nbefore disposal.\n",
+        "references": [
+            "Rule 149",
+            "Rule 196"
+        ]
+    },
+    {
+        "chunk_id": 6,
+        "source": "gfr_procurement_rules.txt",
+        "content": "le or obsolete IT hardware must be\ncertified by a Technical Condemnation Committee\nbefore disposal.\n\nHard drives and SSDs must be physically\ndegaussed or shredded prior to handover to\nauthorized e-waste recyclers.\n\nRule 210: Emergency Procurement\n\nIn the event of a declared natural disaster or\npublic health emergency, emergency procurement\nof essential relief supplies up to Rs. 15,00,000\nmay be authorized under the conditions described\nin this training document.\n",
+        "references": [
+            "Rule 210"
+        ]
+    },
+    {
+        "chunk_id": 7,
+        "source": "gfr_procurement_rules.txt",
+        "content": "thorized under the conditions described\nin this training document.\n",
+        "references": []
+    }
+]
